@@ -1,0 +1,69 @@
+#education {
+  background: var(--secondary);
+}
+
+.education-card {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  padding: 48px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  max-width: 700px;
+  margin: 0 auto;
+  backdrop-filter: blur(10px);
+  transition: border-color 0.3s;
+}
+
+.education-card:hover {
+  border-color: var(--accent);
+}
+
+.edu-icon-wrap {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-glow);
+  border-radius: 20px;
+  color: var(--accent-light);
+  font-size: 36px;
+}
+
+.edu-content h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.edu-school {
+  color: var(--accent-light);
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.edu-university {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.edu-year {
+  display: inline-block;
+  padding: 4px 14px;
+  background: var(--accent-glow);
+  color: var(--accent-light);
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .education-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px;
+  }
+}
